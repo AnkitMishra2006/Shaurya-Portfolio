@@ -12,7 +12,7 @@ export const COLORS = {
 
 // Resume Configuration
 export const RESUME_CONFIG = {
-  driveLink: "https://drive.google.com/file/d/1pPD2jW4DdLCgFev8Id4vw0YXMUTL9ZmK/view?usp=sharing",
+  driveLink: "https://drive.google.com/file/d/1iEGz88kv1rgUGsnECa2j8g9XuqoN7MT1/view",
   fileName: "Shaurya_Shandilya_Resume.pdf",
 }
 
