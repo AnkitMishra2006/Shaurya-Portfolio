@@ -1,52 +1,56 @@
-import type { Metadata } from "next";
-import { GeistSans } from "geist/font/sans";
-import { GeistMono } from "geist/font/mono";
-import "./globals.css";
+import type { Metadata } from 'next'
+import { Geist, Geist_Mono } from 'next/font/google'
+import { Analytics } from '@vercel/analytics/next'
+import './globals.css'
+
+const _geist = Geist({ subsets: ["latin"] });
+const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: {
-    default: "Shaurya Shandilya - Law Student Portfolio",
-    template: "%s | Shaurya Shandilya",
+  title: 'Shaurya Shandilya - Law Student Portfolio',
+  description: 'Portfolio of Shaurya Shandilya, a dedicated law student showcasing academic achievements, internships, and legal projects.',
+  generator: 'Next.js',
+  icons: {
+    icon: [
+      {
+        url: '/shaurya_shandilya_logo-light.png',
+        media: '(prefers-color-scheme: light)',
+      },
+      {
+        url: '/shaurya_shandilya_logo-dark.png',
+        media: '(prefers-color-scheme: dark)',
+      },
+      {
+        url: '/shaurya_shandilya_logo-light.png',
+        type: 'image/svg+xml',
+      },
+    ],
+    apple: '/shaurya_shandilya_logo-light.png',
   },
-  description:
-    "BA LLB student at Asian Law College, Delhi. Passionate about justice, legal research, and child rights law. Experienced in legal internships at Kumar Chandiwal & Associates and The Amikus Qriae.",
   keywords: [
-    "law student",
-    "legal intern",
-    "BA LLB",
-    "Asian Law College",
-    "legal research",
-    "child rights law",
-    "POCSO law",
-    "legal drafting",
-    "Delhi law student",
-    "legal portfolio",
-    "justice",
-    "legal career",
-    "Shaurya Shandilya",
+    'Shaurya Shandilya',
+    'Law Student',
+    'Legal Portfolio',
+    'Internships',
+    'Academic Achievements',
+    'Legal Projects',
+    'Resume',
+    'Contact Information',
   ],
-  authors: [{ name: "Shaurya Shandilya" }],
-  creator: "Shaurya Shandilya",
-  publisher: "Shaurya Shandilya",
-};
+  
+}
 
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode;
+  children: React.ReactNode
 }>) {
   return (
     <html lang="en">
-      <head>
-        <style>{`
-html {
-  font-family: ${GeistSans.style.fontFamily};
-  --font-sans: ${GeistSans.variable};
-  --font-mono: ${GeistMono.variable};
-}
-        `}</style>
-      </head>
-      <body>{children}</body>
+      <body className={`font-sans antialiased`}>
+        {children}
+        <Analytics />
+      </body>
     </html>
-  );
+  )
 }

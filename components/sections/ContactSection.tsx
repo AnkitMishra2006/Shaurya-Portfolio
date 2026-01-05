@@ -4,7 +4,7 @@ import type React from "react"
 
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
-import { Mail, Loader2 } from "lucide-react"
+import { Mail, Loader2, ExternalLink } from "lucide-react"
 import { CONTACT_INFO, SECTION_HEADINGS, CONTACT_CONTENT } from "@/lib/constants"
 import { sendContactEmail, type ContactFormData } from "@/lib/email-service"
 import { useToast } from "@/components/ui/toast"
@@ -102,23 +102,52 @@ export default function ContactSection() {
           <div className="space-y-6 animate-fade-in-up" style={{ animationDelay: "400ms" }}>
             <h3 className="text-2xl font-semibold text-navy mb-6">Contact Information</h3>
             {CONTACT_INFO.map((contact, index) => {
-              const colors = ["text-gold", "text-burgundy", "text-navy"]
-              const bgColors = ["bg-gold", "bg-burgundy", "bg-navy"]
+              const colors = ["text-gold", "text-burgundy", "text-blue-700", "text-navy"]
+              const bgColors = ["bg-gold", "bg-burgundy", "bg-blue-600", "bg-navy"]
+
+              const isClickable =
+                contact.action &&
+                (contact.title === "LinkedIn" || contact.title === "Email" || contact.title === "Phone")
+
               return (
                 <div
                   key={contact.title}
-                  className="flex items-center gap-4 p-4 bg-taupe rounded-lg hover:bg-gold hover:scale-105 transition-all duration-300 group animate-fade-in-up"
+                  className="animate-fade-in-up"
                   style={{ animationDelay: `${600 + index * 100}ms` }}
                 >
-                  <div
-                    className={`w-12 h-12 ${bgColors[index]} rounded-full flex items-center justify-center transition-transform duration-300 group-hover:scale-110`}
-                  >
-                    <contact.icon className="w-6 h-6 text-white-custom" />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-navy group-hover:text-navy">{contact.title}</h4>
-                    <p className="text-gray-custom group-hover:text-navy">{contact.value}</p>
-                  </div>
+                  {isClickable ? (
+                    <a
+                      href={contact.action}
+                      target={contact.title === "LinkedIn" ? "_blank" : undefined}
+                      rel={contact.title === "LinkedIn" ? "noopener noreferrer" : undefined}
+                      className="flex items-center gap-4 p-4 bg-taupe rounded-lg hover:bg-gold hover:scale-105 transition-all duration-300 group"
+                    >
+                      <div
+                        className={`w-12 h-12 ${bgColors[index]} rounded-full flex items-center justify-center transition-transform duration-300 group-hover:scale-110`}
+                      >
+                        <contact.icon className="w-6 h-6 text-white-custom" />
+                      </div>
+                      <div className="flex-1">
+                        <h4 className="font-semibold text-navy group-hover:text-navy">{contact.title}</h4>
+                        <p className="text-gray-custom group-hover:text-navy">{contact.value}</p>
+                      </div>
+                      {contact.title === "LinkedIn" && (
+                        <ExternalLink className="w-4 h-4 text-navy group-hover:text-navy" />
+                      )}
+                    </a>
+                  ) : (
+                    <div className="flex items-center gap-4 p-4 bg-taupe rounded-lg hover:bg-gold hover:scale-105 transition-all duration-300 group">
+                      <div
+                        className={`w-12 h-12 ${bgColors[index]} rounded-full flex items-center justify-center transition-transform duration-300 group-hover:scale-110`}
+                      >
+                        <contact.icon className="w-6 h-6 text-white-custom" />
+                      </div>
+                      <div>
+                        <h4 className="font-semibold text-navy group-hover:text-navy">{contact.title}</h4>
+                        <p className="text-gray-custom group-hover:text-navy">{contact.value}</p>
+                      </div>
+                    </div>
+                  )}
                 </div>
               )
             })}

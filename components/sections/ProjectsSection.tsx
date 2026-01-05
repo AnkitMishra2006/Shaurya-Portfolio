@@ -2,11 +2,11 @@
 
 import { Badge } from "@/components/ui/badge"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { PROJECTS, SECTION_HEADINGS } from "@/lib/constants"
+import { PROJECTS, SECTION_HEADINGS, COLORS } from "@/lib/constants"
 
 export default function ProjectsSection() {
   return (
-    <section id="projects" className="py-16 px-4 bg-taupe">
+    <section id="projects" className="py-16 px-4" style={{ backgroundColor: COLORS.projectsBg }}>
       <div className="max-w-6xl mx-auto">
         <h2 className="text-3xl font-bold text-center mb-12 text-navy animate-fade-in-up">
           {SECTION_HEADINGS.projects}

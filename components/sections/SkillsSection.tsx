@@ -1,11 +1,11 @@
 "use client"
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { SKILLS, SECTION_HEADINGS } from "@/lib/constants"
+import { SKILLS, SECTION_HEADINGS, COLORS } from "@/lib/constants"
 
 export default function SkillsSection() {
   return (
-    <section id="skills" className="py-16 px-4 bg-white-custom">
+    <section id="skills" className="py-16 px-4" style={{ backgroundColor: COLORS.skillsBg }}>
       <div className="max-w-6xl mx-auto">
         <h2 className="text-3xl font-bold text-center mb-12 text-navy animate-fade-in-up">{SECTION_HEADINGS.skills}</h2>
         <div className="grid md:grid-cols-3 gap-8">
