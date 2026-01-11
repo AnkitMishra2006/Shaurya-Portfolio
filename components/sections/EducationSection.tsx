@@ -92,7 +92,7 @@ export default function EducationSection() {
             {CERTIFICATES.map((cert, index) => (
               <Card
                 key={cert.credentialId}
-                className="border-gold shadow-lg hover:shadow-2xl transition-all duration-500 animate-fade-in-up"
+                className="border-gold shadow-lg hover:shadow-2xl transition-all duration-500 animate-fade-in-up mt-4"
                 style={{ animationDelay: `${300 + index * 100}ms`, backgroundColor: COLORS.educationBg }}
               >
                 <CardContent className="bg-white-custom p-6">

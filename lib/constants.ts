@@ -1,4 +1,13 @@
-import { Mail, MapPin, Phone, Scale, Users, FileText, BookOpen, Linkedin } from "lucide-react"
+import {
+  Mail,
+  MapPin,
+  Phone,
+  Scale,
+  Users,
+  FileText,
+  BookOpen,
+  Linkedin,
+} from "lucide-react";
 
 // Color Palette
 // export const COLORS = {
@@ -35,26 +44,28 @@ export const COLORS = {
   skillsBg: "#F1EFEA", // Clean, readable
   contactBg: "#E7E3DC", // Distinct but not heavy
   footerBg: "#0F1922", // Slightly darker than header for closure
-} as const
+} as const;
 
 // Resume Configuration
 export const RESUME_CONFIG = {
-  driveLink: "https://drive.google.com/file/d/1QaTiiPLyKEzZJhqPElbDtWOzaDe4q_vJ/view?usp=drivesdk",
+  driveLink:
+    "https://drive.google.com/file/d/1QaTiiPLyKEzZJhqPElbDtWOzaDe4q_vJ/view?usp=drivesdk",
   fileName: "Shaurya_Shandilya_Resume.pdf",
-}
+};
 
 // Personal Information
 export const PERSONAL_INFO = {
   name: "Shaurya Shandilya",
   title: "Student of Law, Learner, Enthusiast",
   location: "Asian Law College, Delhi",
-  fullAddress: "Plot A2, Block C, Tower 2, Sector 125, Noida, Uttar Pradesh 201303, India",
+  fullAddress:
+    "Plot A2, Block C, Tower 2, Sector 125, Noida, Uttar Pradesh 201303, India",
   email: "shauryashandilya45@gmail.com",
   phone: "+91 96673 39444",
   city: "Delhi, India",
   linkedin: "www.linkedin.com/in/shaurya-shandilya-928a64292",
   linkedinUrl: "https://www.linkedin.com/in/shaurya-shandilya-928a64292", // Added LinkedIn URL for clickable link
-}
+};
 
 // About Section Content
 export const ABOUT_CONTENT = {
@@ -63,7 +74,12 @@ export const ABOUT_CONTENT = {
   description2:
     "My drive and enthusiasm for the field position me well for a successful career in the legal profession. Through various internships and research opportunities, I have gained practical experience in legal research, case analysis, and legal documentation.",
   heroDescription: "",
-  badges: ["Legal Service", "Legal Administration", "Legal Information", "Legal Research"],
+  badges: [
+    "Legal Service",
+    "Legal Administration",
+    "Legal Information",
+    "Legal Research",
+  ],
   philosophyCards: [
     {
       icon: Scale,
@@ -78,7 +94,7 @@ export const ABOUT_CONTENT = {
       color: "text-green-600",
     },
   ],
-}
+};
 
 // Education Information
 export const EDUCATION = {
@@ -97,7 +113,7 @@ export const EDUCATION = {
     "Child Rights Law",
     "Legal Research & Writing",
   ],
-}
+};
 
 // Skills Data
 export const SKILLS = {
@@ -140,7 +156,7 @@ export const SKILLS = {
       "Case File Management",
     ],
   },
-}
+};
 
 // Projects Data
 export const PROJECTS = [
@@ -160,7 +176,12 @@ export const PROJECTS = [
     iconColor: "text-gold",
     description:
       "Completed internship at Kumar Chandiwal and Associates along with Just Rights For Children. Drafted bail replies, written arguments, and translated legal judgments in POCSO-related matters. Conducted research on child rights laws and attended court proceedings.",
-    badges: ["POCSO Law", "Legal Drafting", "Court Proceedings", "Child Rights"],
+    badges: [
+      "POCSO Law",
+      "Legal Drafting",
+      "Court Proceedings",
+      "Child Rights",
+    ],
   },
   {
     title: "The Amikus Qriae",
@@ -169,7 +190,12 @@ export const PROJECTS = [
     iconColor: "text-burgundy",
     description:
       "Gained hands-on experience in legal research and drafting. Analyzed case laws, interpreted statutes, and prepared legal documents including research articles, case briefs, and legal opinions using proper citation formats.",
-    badges: ["Legal Research", "Case Analysis", "Legal Writing", "Citation Formats"],
+    badges: [
+      "Legal Research",
+      "Case Analysis",
+      "Legal Writing",
+      "Citation Formats",
+    ],
   },
   {
     title: "KANOONWISE.COM",
@@ -178,7 +204,12 @@ export const PROJECTS = [
     iconColor: "text-navy",
     description:
       "Gained hands-on experience in legal research, analyzing case laws & statutes, and drafting research papers. Developed strong research skills, attention to detail, and knowledge of various legal subjects.",
-    badges: ["Legal Research", "Case Law Analysis", "Research Papers", "Legal Documentation"],
+    badges: [
+      "Legal Research",
+      "Case Law Analysis",
+      "Research Papers",
+      "Legal Documentation",
+    ],
   },
   {
     title: "Legal Vidhiya",
@@ -187,22 +218,57 @@ export const PROJECTS = [
     iconColor: "text-navy",
     description:
       "Conducted research on a wide range of legal topics. Learned practical applications of law and how research helps lawyers be more efficient and knowledgeable. Gained experience in article writing, citations, and research formatting.",
-    badges: ["Legal Research", "Article Writing", "Legal Citation", "Law Application"],
+    badges: [
+      "Legal Research",
+      "Article Writing",
+      "Legal Citation",
+      "Law Application",
+    ],
   },
-]
+];
 
 // Certificates Data
 export const CERTIFICATES = [
   {
-    title: "Advanced Certificate Course on Domestic & International Arbitration",
-    institution: "Dharmashastra National Law University, Jabalpur (DNLU Official)",
+    title:
+      "Advanced Certificate Course on Domestic & International Arbitration",
+    institution:
+      "Dharmashastra National Law University, Jabalpur (DNLU Official)",
     issuedDate: "Aug 2025",
     credentialId: "DNLU/CLERA/3598/2024-25",
     logo: "/images/DNLU_logo.png",
     certificate: "/images/DNLU_certificate.jpg",
     skills: ["Law", "Arbitration", "Legal Practice"],
   },
-]
+  {
+    title: "Essentials of Research and Publication",
+    institution: "Manupatra Academy",
+    issuedDate: "Jan 2026",
+    credentialId: "8AE5B7FE80A94B27",
+    logo: "/images/manupatra_academy_logo.jpg",
+    certificate: "/images/manupatra_academy_certificate.png",
+    skills: [
+      "Legal Research",
+      "Academic Writing",
+      "Research Methodology",
+      "Legal Publication",
+    ],
+  },
+  {
+    title: "Certified Legal Researcher in Online Legal Research",
+    institution: "Manupatra",
+    issuedDate: "Jan 2026",
+    credentialId: "E230E25FCCBC4F03",
+    logo: "/images/manupatra_logo.jpg",
+    certificate: "/images/manupatra_certificate.png",
+    skills: [
+      "Online Legal Research",
+      "Case Law Research",
+      "Statutory Research",
+      "Legal Databases",
+    ],
+  },
+];
 
 // Navigation Links
 export const NAV_LINKS = [
@@ -211,7 +277,7 @@ export const NAV_LINKS = [
   { href: "#experience", label: "Experience" },
   { href: "#skills", label: "Skills" },
   { href: "#contact", label: "Contact" },
-]
+];
 
 // Contact Information
 export const CONTACT_INFO = [
@@ -242,10 +308,11 @@ export const CONTACT_INFO = [
     value: PERSONAL_INFO.city,
     color: "text-purple-600",
   },
-]
+];
 
 // Footer Content
-export const FOOTER_TEXT = "Built with passion for justice and legal excellence."
+export const FOOTER_TEXT =
+  "Built with passion for justice and legal excellence.";
 
 // Section Headings
 export const SECTION_HEADINGS = {
@@ -254,26 +321,30 @@ export const SECTION_HEADINGS = {
   skills: "Skills & Competencies",
   projects: "Academic Projects & Experience",
   contact: "Get In Touch",
-}
+};
 
 // Contact Section Content
 export const CONTACT_CONTENT = {
   description:
     "I'm always open to discussing legal opportunities, academic collaborations, or professional networking.",
-}
+};
 
 // Experiences Data
 export const EXPERIENCES = [
-  
   {
     title: "Office of Sr. Advocate Pradeep Rai",
     position: "Legal Intern",
     duration: "August 2025 (1 month)",
     location: "Noida, Uttar Pradesh, India",
     logo: "/images/pradeep_rai_office_logo.jpg",
-    certificate: null,
-    description: "Internship at the office of Sr. Advocate Pradeep Rai focusing on legal research and case analysis.",
-    highlights: ["Legal research and case analysis", "Exposure to various areas of law", "Legal practice experience"],
+    certificate: "/images/pradeep_rai_office_certificate.jpeg",
+    description:
+      "Internship at the office of Sr. Advocate Pradeep Rai focusing on legal research and case analysis.",
+    highlights: [
+      "Legal research and case analysis",
+      "Exposure to various areas of law",
+      "Legal practice experience",
+    ],
     skills: ["Legal Research", "Case Analysis", "Legal Practice"],
   },
   {
@@ -291,7 +362,12 @@ export const EXPERIENCES = [
       "Tracked case progress using e-Court Services portal",
       "Attended in-camera court proceedings at Karkardooma Court",
     ],
-    skills: ["POCSO Law", "Legal Drafting", "Court Proceedings", "Child Rights"],
+    skills: [
+      "POCSO Law",
+      "Legal Drafting",
+      "Court Proceedings",
+      "Child Rights",
+    ],
   },
   {
     title: "The Amikus Qriae",
@@ -308,7 +384,12 @@ export const EXPERIENCES = [
       "Used legal databases with proper citation formats (Bluebook and ILI)",
       "Strengthened legal writing and argumentation skills",
     ],
-    skills: ["Legal Research", "Case Analysis", "Legal Writing", "Citation Formats"],
+    skills: [
+      "Legal Research",
+      "Case Analysis",
+      "Legal Writing",
+      "Citation Formats",
+    ],
   },
   {
     title: "KANOONWISE.COM",
@@ -325,7 +406,12 @@ export const EXPERIENCES = [
       "Drafted research papers",
       "Developed strong research skills and attention to detail",
     ],
-    skills: ["Legal Research", "Case Law Analysis", "Research Papers", "Legal Documentation"],
+    skills: [
+      "Legal Research",
+      "Case Law Analysis",
+      "Research Papers",
+      "Legal Documentation",
+    ],
   },
   {
     title: "Legal Vidhiya",
@@ -334,30 +420,19 @@ export const EXPERIENCES = [
     location: "Delhi, India",
     logo: "/images/legal_vidhiya_logo.jpg",
     certificate: "/images/legal_vidhya_certificate.jpg",
-    description: "Conducted research on a wide range of legal topics with focus on practical applications of law.",
+    description:
+      "Conducted research on a wide range of legal topics with focus on practical applications of law.",
     highlights: [
       "Researched on a wide range of legal topics",
       "Learned practical applications of laws",
       "Understood how research helps lawyers be more efficient and knowledgeable",
       "Gained experience in article writing, legal citations, and research formatting",
     ],
-    skills: ["Legal Research", "Article Writing", "Legal Citation", "Law Application"],
-  },
-  {
-    title: "V Devi Foundation",
-    position: "Campaign Volunteer",
-    duration: "May 2023 - August 2023 (4 months)",
-    location: "Delhi, India",
-    logo: "/images/v_devi_foundation_logo.jpg",
-    certificate: null,
-    description:
-      "Actively involved in advocating for the organization's mission and initiatives. Role includes organizing and participating in community outreach efforts, coordinating events, and mobilizing support through various channels.",
-    highlights: [
-      "Organized and participated in community outreach efforts",
-      "Coordinated events and mobilized support through various channels",
-      "Assisted with campaign strategy and promotional materials development",
-      "Engaged with the public to raise awareness and drive action",
+    skills: [
+      "Legal Research",
+      "Article Writing",
+      "Legal Citation",
+      "Law Application",
     ],
-    skills: ["Campaign Management", "Community Outreach", "Event Coordination", "Public Awareness"],
-  }
-]
+  },
+];

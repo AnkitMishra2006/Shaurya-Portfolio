@@ -57,11 +57,11 @@ export default function HeroSection() {
   }
 
   return (
-    <section className="py-16 px-4 md:py-24" style={{ backgroundColor: COLORS.heroBg }}>
+    <section className="py-16 px-20 md:py-24" style={{ backgroundColor: COLORS.heroBg }}>
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col-reverse md:flex-row items-center gap-8 md:gap-16 lg:gap-20">
           {/* Left Side - Text Content */}
-          <div className="w-full md:w-1/2 flex flex-col justify-center animate-fade-in-up">
+          <div className="w-full md:w-1/2 flex flex-col justify-end animate-fade-in-up">
             {/* Name */}
             <h1
               className="text-4xl md:text-5xl lg:text-6xl font-bold text-navy mb-4"
@@ -115,10 +115,10 @@ export default function HeroSection() {
                 variant="outline"
                 size="lg"
                 className="transition-all duration-300 hover:scale-105 transform bg-transparent"
-                style={{
-                  borderColor: COLORS.navy,
-                  color: COLORS.navy,
-                }}
+                // style={{
+                //   borderColor: COLORS.navy,
+                //   color: COLORS.navy,
+                // }}
                 onClick={handleResumeClick}
               >
                 <BookOpen className="w-5 h-5 mr-2" />
